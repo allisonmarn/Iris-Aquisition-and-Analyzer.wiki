@@ -3,8 +3,8 @@
 1. Install Eclipse IDE for Java: [https://www.eclipse.org/downloads/packages/](https://www.eclipse.org/downloads/packages/)
 2. Clone this GitHub repository [https://github.com/allisonmarn/Iris-Aquisition-and-Analyzer/](https://github.com/allisonmarn/Iris-Aquisition-and-Analyzer/)
 3. Open Project in Eclipse: "File" > "Open Projects from File System" > Select Iris-Acquisition-and-Analyzer folder
-4. In Eclipse, Navigate to "Help" > "Install" > Next to "Work with" Select "--All Available Sites--"
-5. In the window below, select General Purpose Tools, and then the select the subcategory e(fx)clipse. CLick "Next", agree to the terms, and "Finish"
+4. In Eclipse, Navigate to "Help" > "Install New Software" > "Work with", Select "--All Available Sites--"
+5. In the window below, select "General Purpose Tools", and then the select the subcategory "e(fx)clipse - IDE". CLick "Next", agree to the terms, and "Finish"
 
 # Install Gradle
 Gradle is a tool for automated testing. Follow the instructions for your computer on [this page](https://docs.gradle.org/current/userguide/installation.html). Test that it's installed with `gradle -v`.
