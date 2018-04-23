@@ -7,5 +7,6 @@
 5. In the window below, select General Purpose Tools, and then the select the subcategory e(fx)clipse. CLick "Next", agree to the terms, and "Finish"
 
 # Install Gradle
-Gradle is a tool for automated testing. Follow the instructions for your computer on [this page](https://docs.gradle.org/current/userguide/installation.html). Test that it's installed with `gradle -v`
+Gradle is a tool for automated testing. Follow the instructions for your computer on [this page](https://docs.gradle.org/current/userguide/installation.html). Test that it's installed with `gradle -v`.
+
 
