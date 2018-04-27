@@ -13,7 +13,10 @@ Gradle is a tool for automated testing. Follow the instructions for your compute
 2. Open Project in Eclipse: "File" > "Open Projects from File System" > Select Iris-Acquisition-and-Analyzer folder
 
 # Building with Gradle
-Make sure your JAVA_HOME variable is set to your java directory. You can build the project with gradle using the following commands:
+
+1. Make sure your JAVA_HOME variable is set to your java directory. 
+2. Add JUnit to your Iris-Aquisition-and-Analyzer/jars folder
+3. You can then build the project with Gradle using the following commands:
 
 gradlew build (MacOS)
 
